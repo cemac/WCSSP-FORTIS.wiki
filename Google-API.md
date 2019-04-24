@@ -6,3 +6,5 @@ Notes on moving to Google API
 4. wcssp.fortis.training@gmail.com owns a google cloud account
 5. Create a bucket in storage section of google cloud 
 6. Create credentials (APIS and Services) created storage admin credentials
+7. Follow [https://cloud.google.com/docs/authentication/getting-started#auth-cloud-implicit-python](https://cloud.google.com/docs/authentication/getting-started#auth-cloud-implicit-python)
+8. and source in .env
