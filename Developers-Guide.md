@@ -29,5 +29,9 @@
 NB app was set up as pipenv installed packages - requires effort to switch this
 Options update dependencies on live app:
 1. Switch to conda on heroku - possible but perhaps why risk breaking something that works
-2. make a pip install-able requiremnts.txt and create a pip env and lock from that i.e remove `=py[a-z,0-9]{2,}_[0-0]{1,}`
+2. make a pip install-able requiremnts.txt and create a pip env and lock from that 
+   * i.e remove `=py[a-z,0-9]{2,}_[0-0]{1,}`
+   * replace = with ==
+   * replace "== with "<= in generated pipfile
+   * run `pipenv install --skip-lock` to install packages 
 3. small changes simply edit Pipfile manually
