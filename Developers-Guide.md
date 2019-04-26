@@ -16,3 +16,17 @@
 9. make your edits and test
 10. Update requirements.txt etc `conda env export | grep -v "^prefix: " >  fortis.yml`
 11. edit layout.html (uncomment out script with comment `<!-- FORCE https script -->`) gives https capability on heroku
+
+## Heroku
+
+0. Prerequiste - have heroku account and in install CLI
+1. `heroku login`
+2. `heroku create --remote staging --app fortis-training` 
+3. `git config heroku.remote staging`
+4. `git push heroku <branch name>` I ofter 
+
+## Pipenv vs conda 
+NB app was set up as pipenv installed packages - requires effort to switch this
+Options update dependencies on live app:
+1. Switch to conda on heroku - possible but perhaps why risk breaking something that works
+2. 
