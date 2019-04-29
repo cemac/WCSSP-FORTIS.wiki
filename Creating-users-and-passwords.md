@@ -2,7 +2,7 @@
 
 APG requires sudo - if your employer doesn't allow sudo
 
-* spin up lightweight VM via google cloud (ubuntu LTS reccomended)
+* spin up VM via google cloud (4 CPUs min else APG is very slow) (ubuntu LTS reccomended)
 * ssh in
 * `sudo apt-get install <fav editor>`
 * `sudo apt-get install apg`
