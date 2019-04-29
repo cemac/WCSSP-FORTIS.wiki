@@ -12,11 +12,12 @@
 5. `createdb FORTIS`
 6. edit layout.html (comment out script with comment `<!-- FORCE https script -->`) not for local servers
 7. `python manage.py db upgrade`
-8. `python manage.py runserver`
-9. make your edits and test
-10. Update requirements.txt etc `conda env export | grep -v "^prefix: " >  fortis.yml`
-11. edit layout.html (uncomment out script with comment `<!-- FORCE https script -->`) gives https capability on heroku
-
+8. CEMAC staff - Decrypt credentials.json. Others - follow Google API instructions to generate credentials file
+9. `python manage.py runserver`
+10. make your edits and test
+11. Update requirements.txt etc `conda env export | grep -v "^prefix: " >  fortis.yml`
+12. edit layout.html (uncomment out script with comment `<!-- FORCE https script -->`) gives https capability on heroku
+13. Follow generating users guide
 ## Heroku
 
 0. Prerequiste - have heroku account and in install CLI
