@@ -17,7 +17,7 @@
 10. make your edits and test
 11. Update requirements.txt etc `conda env export | grep -v "^prefix: " >  fortis.yml`
 12. edit layout.html (uncomment out script with comment `<!-- FORCE https script -->`) gives https capability on heroku
-13. Follow generating users guide
+13. Follow [generating users guide](https://github.com/cemac/WCSSP-FORTIS/wiki/Creating-users-and-passwords)
 ## Heroku
 
 0. Prerequiste - have heroku account and in install CLI
